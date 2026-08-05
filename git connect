@@ -1,3 +1,7 @@
 git init
 git remote add origin https://github.com/soulEaterScythe/Project-for-breaking-free.git
 git remote -v
+git add.
+git commit -m "Initiate React project setup"
+git branch -M main
+git push -u origin main
